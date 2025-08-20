@@ -1,83 +1,54 @@
-# LiterAlura - Catálogo de Livros
+# 📚 LiterAlura - Catálogo de Livros
 
-![Badge em Desenvolvimento](http://img.shields.io/static/v1?label=STATUS&message=CONCLUÍDO&color=GREEN&style=for-the-badge)
+---
+![5b3e14cd-f8f9-4089-8eb2-7ea214bdd176.png](../../../../../../../JULIA%7E1.CAS/AppData/Local/Temp/5b3e14cd-f8f9-4089-8eb2-7ea214bdd176.png)
 
-## 📖 Descrição do Projeto
-LiterAlura é um catálogo de livros interativo que funciona via console. Este projeto foi desenvolvido como parte do desafio de programação da Alura, com o objetivo de praticar o consumo de APIs, manipulação de dados JSON e persistência de dados em um banco de dados relacional. A aplicação busca livros na API Gutendex, armazena as informações em um banco de dados PostgreSQL e permite que o usuário interaja com os dados através de um menu de opções.
+[![Java](https://img.shields.io/badge/Java-17%2B-blue?logo=java&logoColor=white)](https://www.oracle.com/java/)  
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-green?logo=springboot)](https://spring.io/projects/spring-boot)  
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DB-blue?logo=postgresql)](https://www.postgresql.org/)  
+[![IDE](https://img.shields.io/badge/IDE-IntelliJ%20IDEA-purple?logo=intellijidea)](https://www.jetbrains.com/idea/)  
+---
+
+## 📖 Sobre o Projeto  
+
+**LiterAlura** é um catálogo de livros interativo que funciona via **console**.  
+O projeto foi desenvolvido como parte do desafio de programação da **Alura**, com foco em:  
+
+- Consumo de **APIs REST**  
+- Manipulação de **dados JSON**  
+- Persistência de dados em **banco relacional**  
+
+A aplicação realiza buscas de livros na **API Gutendex**, armazena os resultados em um **banco PostgreSQL** e permite ao usuário interagir com os dados por meio de um **menu intuitivo**.  
 
 ---
 
-### ✅ Funcionalidades
+## ✅ Funcionalidades  
 
-O programa oferece as seguintes opções no menu:
+O menu da aplicação oferece:  
 
-- **1. Buscar livro pelo título:** Realiza uma consulta na API Gutendex pelo título do livro, salva o livro e seu autor no banco de dados.
-- **2. Listar livros registrados:** Exibe todos os livros que já foram salvos no banco de dados.
-- **3. Listar autores registrados:** Mostra todos os autores salvos no banco de dados.
-- **4. Listar autores vivos em um determinado ano:** Permite ao usuário inserir um ano e exibe os autores que estavam vivos naquele período.
-- **5. Listar livros em um determinado idioma:** Exibe uma lista de livros filtrados por um idioma específico (ex: "en" para inglês, "pt" para português).
-- **0. Sair:** Encerra a aplicação.
-
----
-
-### 🛠️ Tecnologias Utilizadas
-
-- **Java 17:** Linguagem principal do projeto.
-- **Spring Boot 3:** Framework para criação da aplicação, gerenciamento de dependências e configuração.
-- **Spring Data JPA:** Para persistência de dados e comunicação com o banco de dados.
-- **PostgreSQL:** Banco de dados relacional utilizado para armazenar os livros e autores.
-- **Maven:** Gerenciador de dependências do projeto.
-- **API Gutendex:** API pública utilizada para a busca de dados dos livros.
-- **Jackson:** Biblioteca para manipulação e conversão de dados JSON para objetos Java.
+1. 🔎 **Buscar livro pelo título** → consulta a API Gutendex e salva livro + autor no banco  
+2. 📚 **Listar livros registrados** → exibe todos os livros armazenados  
+3. ✍️ **Listar autores registrados** → mostra os autores já cadastrados  
+4. ⏳ **Listar autores vivos em determinado ano** → pesquisa por ano informado  
+5. 🌍 **Listar livros por idioma** → filtra livros por idioma (`en`, `pt`, etc.)  
+0. 🚪 **Sair** → encerra a aplicação  
 
 ---
 
-### 🚀 Como Executar o Projeto
+## 🛠️ Tecnologias  
 
-Siga os passos abaixo para executar o projeto em sua máquina local.
+- **Java 17** → linguagem principal  
+- **Spring Boot 3** → criação da aplicação e gerenciamento de dependências  
+- **Spring Data JPA** → integração com banco relacional  
+- **PostgreSQL** → armazenamento de livros e autores  
+- **Maven** → build e dependências  
+- **Gutendex API** → busca de livros  
+- **Jackson** → manipulação de JSON  
 
-**Pré-requisitos:**
-- **Java 17** (ou superior) instalado.
-- **Maven 4** (ou superior) instalado.
-- **PostgreSQL 16** (ou superior) instalado e rodando.
-
-**1. Clone o Repositório**
-```bash
-git clone (https://github.com/leonardoferrza/literalura-challenge.git)
-```
-**2. Configure o Banco de Dados**
-
-Antes de executar, é essencial configurar a conexão com o seu banco de dados local.
-
--   Certifique-se de ter criado um banco de dados vazio no PostgreSQL com o nome `literalura`.
--   Abra o arquivo `src/main/resources/application.properties`.
--   Altere as seguintes linhas com as suas credenciais:
-
-```properties
-spring.datasource.url=jdbc:postgresql://localhost:5432/literalura
-spring.datasource.username=seu_usuario_postgres
-spring.datasource.password=sua_senha_postgres
-```
-⚠️ **Importante:** Substitua `seu_usuario_postgres` e `sua_senha_postgres` pelas suas credenciais reais do PostgreSQL que você configurou durante a instalação.
-
-**3. Execute a Aplicação**
-
-Você pode iniciar a aplicação de duas maneiras:
-
-**Opção A: Pela sua IDE (ex: IntelliJ, Eclipse)**
-1.  Abra o projeto na sua IDE.
-2.  Localize a classe principal `LiteraluraApplication.java`.
-3.  Clique com o botão direito sobre o arquivo e selecione `Run 'LiteraluraApplication'`.
-
-**Opção B: Via Terminal com Maven**
-1.  Abra um terminal na pasta raiz do projeto.
-2.  Execute o seguinte comando:
-```bash
-mvn spring-boot:run
-```
+---
 ## 🧑‍💻 Autor
 
-**Leonardo Ferrza**
+**Júlia Castilho**
 
-* LinkedIn: [leonardoferrza](https://www.linkedin.com/in/leonardoferrza)
-* GitHub: [leonardoferrza](https://github.com/leonardoferrza)
+* LinkedIn: [Júlia Borges Bassi Castilho](https://www.linkedin.com/in/julia-bbassi-castilho)
+* GitHub: [jcastilh0](https://github.com/jcastilh0)
