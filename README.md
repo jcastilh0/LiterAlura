@@ -1,12 +1,18 @@
 # 📚 LiterAlura - Catálogo de Livros
 
----
-![5b3e14cd-f8f9-4089-8eb2-7ea214bdd176.png](../../../../../../../JULIA%7E1.CAS/AppData/Local/Temp/5b3e14cd-f8f9-4089-8eb2-7ea214bdd176.png)
+<p align="center">
+  <span>
+    <img width="200" height="410" alt="5b3e14cd-f8f9-4089-8eb2-7ea214bdd176" src="https://github.com/user-attachments/assets/15b377b7-534c-46b9-b1b5-edcdefc63177" />
+  </span>
+  <span style="display: inline-block; vertical-align: middle; max-width: 400px;">
+  </span>
+</p>
 
 [![Java](https://img.shields.io/badge/Java-17%2B-blue?logo=java&logoColor=white)](https://www.oracle.com/java/)  
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-green?logo=springboot)](https://spring.io/projects/spring-boot)  
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DB-blue?logo=postgresql)](https://www.postgresql.org/)  
-[![IDE](https://img.shields.io/badge/IDE-IntelliJ%20IDEA-purple?logo=intellijidea)](https://www.jetbrains.com/idea/)  
+  [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-green?logo=springboot)](https://spring.io/projects/spring-boot)  
+    [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DB-blue?logo=postgresql)](https://www.postgresql.org/)  
+      [![IDE](https://img.shields.io/badge/IDE-IntelliJ%20IDEA-purple?logo=intellijidea)](https://www.jetbrains.com/idea/)  
+      
 ---
 
 ## 📖 Sobre o Projeto  
